@@ -1,0 +1,66 @@
+@import '@fontsource/ibm-plex-sans/400.css';
+@import '@fontsource/ibm-plex-sans/500.css';
+@import '@fontsource/ibm-plex-sans/600.css';
+@import '@fontsource/ibm-plex-mono/400.css';
+@import '@fontsource/ibm-plex-mono/500.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #f7f7f5;
+  background:
+    radial-gradient(circle at top left, rgba(125, 183, 255, 0.18), transparent 36%),
+    radial-gradient(circle at top right, rgba(79, 224, 142, 0.14), transparent 24%),
+    linear-gradient(180deg, #09101a 0%, #0d1522 42%, #070b12 100%);
+  font-family: 'IBM Plex Sans', 'Segoe UI', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0.01)),
+    radial-gradient(circle at 15% 20%, rgba(248, 191, 99, 0.1), transparent 26%),
+    radial-gradient(circle at 80% 18%, rgba(125, 183, 255, 0.12), transparent 20%),
+    radial-gradient(circle at 60% 75%, rgba(79, 224, 142, 0.08), transparent 18%),
+    linear-gradient(180deg, #09101a 0%, #0d1522 42%, #070b12 100%);
+  color: #f7f7f5;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button,
+select {
+  font: inherit;
+}
+
+.panel-grid {
+  background-image: linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+.metal-rule {
+  position: relative;
+}
+
+.metal-rule::after {
+  content: '';
+  position: absolute;
+  inset-inline: 0;
+  bottom: -1px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(248, 247, 245, 0.28), transparent);
+}
